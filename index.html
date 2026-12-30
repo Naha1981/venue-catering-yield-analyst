@@ -475,7 +475,7 @@ button,select{font:inherit;cursor:pointer;color:inherit}
         tip(r2, (r.label2 || "Comparison") + ": " + (o.fmt || E.money)(r.value2));
         s.appendChild(r2);
       }
-      var lab = sv("text", { x: cx, y: zero + (v < 0 ? 18 : -9), class: "val", "text-anchor": "middle" });
+      var lab = sv("text", { x: cx, y: v < 0 ? bot + 16 : top - 8, class: "val", "text-anchor": "middle" });
       lab.textContent = (o.fmt || E.moneyShort)(v);
       s.appendChild(lab);
       var xl = sv("text", { x: cx, y: y1 + 20, class: "axis axis-x", "text-anchor": "middle" });
